@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width,
+          initial-scale=1.0">
+
+    <title>Add Flight</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body class="bg-light">
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold"
+           href="admin.html">
+
+            ✈ AirlinePro 
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse"
+             id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+
+                    <a class="nav-link active"
+                       href="admin.html">
+
+                       <!-- Dashboard --> 
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a class="nav-link"
+                       href="add-flight.html">
+
+                        <!-- Add Flight -->
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a class="nav-link"
+                       href="manage-flights.html">
+
+                        <!--Manage Flights  -->
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a class="nav-link"
+                       href="manage-bookings.html">
+
+                        <!-- Bookings -->
+                    </a>
+
+                </li>
+
+               <li class="nav-item">
+
+    			<a class="nav-link"
+  				 href="admin.html">
+
+       				 Dashboard
+    			</a>
+
+				</li>
+
+                <li class="nav-item">
+
+                    <button class="btn btn-warning ms-2"
+                            onclick="logout()">
+
+                        Logout
+                    </button>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- PAGE -->
+
+<div class="container my-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-8">
+
+            <div class="card shadow border-0 p-5">
+
+                <h1 class="dashboard-title text-center mb-5">
+
+                    Add New Flight ✈
+
+                </h1>
+
+                <form id="addFlightForm">
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-4">
+
+                            <label class="form-label">
+                                Flight Number
+                            </label>
+
+                            <input type="text"
+                                   id="flightNumber"
+                                   class="form-control"
+                                   placeholder="AI101"
+                                   required>
+
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+
+                            <label class="form-label">
+                                Airline Name
+                            </label>
+
+                            <input type="text"
+                                   id="airlineName"
+                                   class="form-control"
+                                   placeholder="Air India"
+                                   required>
+
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+
+                            <label class="form-label">
+                                Source
+                            </label>
+
+                            <input type="text"
+                                   id="source"
+                                   class="form-control"
+                                   placeholder="Mumbai"
+                                   required>
+
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+
+                            <label class="form-label">
+                                Destination
+                            </label>
+
+                            <input type="text"
+                                   id="destination"
+                                   class="form-control"
+                                   placeholder="Delhi"
+                                   required>
+
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+
+                            <label class="form-label">
+                                Departure Date
+                            </label>
+
+                            <input type="date"
+                                   id="departureDate"
+                                   class="form-control"
+                                   required>
+
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+
+                            <label class="form-label">
+                                Departure Time
+                            </label>
+
+                            <input type="time"
+                                   id="departureTime"
+                                   class="form-control"
+                                   required>
+
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+
+                            <label class="form-label">
+                                Ticket Price
+                            </label>
+
+                            <input type="number"
+                                   id="price"
+                                   class="form-control"
+                                   placeholder="5500"
+                                   required>
+
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+
+                            <label class="form-label">
+                                Available Seats
+                            </label>
+
+                            <input type="number"
+                                   id="availableSeats"
+                                   class="form-control"
+                                   placeholder="120"
+                                   required>
+
+                        </div>
+
+                    </div>
+
+                    <button type="submit"
+                            class="btn btn-primary w-100 p-3">
+
+                        Add Flight
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/add-flight.js"></script>
+
+</body>
+</html>
